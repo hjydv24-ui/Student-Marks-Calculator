@@ -23,3 +23,10 @@ else:
     grade = "F"
 
 print("Grade:", grade)
+if average >= 40:
+    status = "PASS"
+else:
+    status = "FAIL"
+
+print("Result:", status)
+
